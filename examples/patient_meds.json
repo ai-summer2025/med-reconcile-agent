@@ -1,0 +1,21 @@
+{
+  "patient_info": {
+    "name": "Patient B",
+    "mrn": "MRN-2024-00900",
+    "dob": "1958-09-22",
+    "age": 67,
+    "discharge_date": "2026-08-09",
+    "admitting_diagnosis": "Atrial fibrillation with rapid ventricular response",
+    "ward": "Cardiology 3 East"
+  },
+  "medications": [
+    "digoxin",
+    "furosemide",
+    "potassium chloride",
+    "lisinopril",
+    "clopidogrel",
+    "omeprazole",
+    "atorvastatin",
+    "metoprolol"
+  ]
+}
