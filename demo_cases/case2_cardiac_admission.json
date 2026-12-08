@@ -1,0 +1,165 @@
+{
+  "patient": {
+    "id": "PT-2024-002",
+    "name": "Robert K.",
+    "age": 65,
+    "weight_kg": 85,
+    "allergies": [
+      "codeine"
+    ],
+    "primary_dx": "NSTEMI, Atrial Fibrillation, HTN, Hyperlipidemia"
+  },
+  "home_medications": [
+    {
+      "name": "Warfarin",
+      "dose": "5mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "AFib anticoagulation"
+    },
+    {
+      "name": "Metoprolol",
+      "dose": "50mg",
+      "route": "PO",
+      "frequency": "BID",
+      "indication": "AFib rate control/HTN"
+    },
+    {
+      "name": "Simvastatin",
+      "dose": "40mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Hyperlipidemia"
+    },
+    {
+      "name": "Lisinopril",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN"
+    },
+    {
+      "name": "Aspirin",
+      "dose": "81mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "Cardioprotection"
+    },
+    {
+      "name": "Omeprazole",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "GERD/GI protection"
+    }
+  ],
+  "admission_medications": [
+    {
+      "name": "Heparin",
+      "dose": "per protocol",
+      "route": "IV",
+      "frequency": "continuous",
+      "indication": "ACS bridge anticoagulation"
+    },
+    {
+      "name": "Aspirin",
+      "dose": "325mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "ACS loading"
+    },
+    {
+      "name": "Clopidogrel",
+      "dose": "75mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "DAPT post-PCI"
+    },
+    {
+      "name": "Metoprolol",
+      "dose": "25mg",
+      "route": "PO",
+      "frequency": "BID",
+      "indication": "ACS/AFib"
+    },
+    {
+      "name": "Amiodarone",
+      "dose": "200mg",
+      "route": "PO",
+      "frequency": "TID",
+      "indication": "New AFib rhythm control"
+    },
+    {
+      "name": "Lisinopril",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN/post-MI"
+    },
+    {
+      "name": "Omeprazole",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "GI protection"
+    }
+  ],
+  "discharge_medications": [
+    {
+      "name": "Warfarin",
+      "dose": "5mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "AFib - RESUME"
+    },
+    {
+      "name": "Aspirin",
+      "dose": "81mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "DAPT"
+    },
+    {
+      "name": "Clopidogrel",
+      "dose": "75mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "DAPT post-PCI"
+    },
+    {
+      "name": "Metoprolol",
+      "dose": "25mg",
+      "route": "PO",
+      "frequency": "BID",
+      "indication": "Post-MI/AFib"
+    },
+    {
+      "name": "Amiodarone",
+      "dose": "200mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "AFib rhythm control"
+    },
+    {
+      "name": "Simvastatin",
+      "dose": "40mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Hyperlipidemia"
+    },
+    {
+      "name": "Lisinopril",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN/post-MI"
+    },
+    {
+      "name": "Omeprazole",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "GI protection"
+    }
+  ]
+}

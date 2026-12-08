@@ -1,0 +1,180 @@
+{
+  "patient": {
+    "id": "PT-2024-003",
+    "name": "Dorothy H.",
+    "age": 83,
+    "weight_kg": 55,
+    "allergies": [
+      "nsaids (prior GI bleed)",
+      "shellfish"
+    ],
+    "primary_dx": "Bipolar disorder, Hypothyroidism, Osteoporosis, HTN, Hyperlipidemia, CKD Stage 2"
+  },
+  "home_medications": [
+    {
+      "name": "Lithium",
+      "dose": "300mg",
+      "route": "PO",
+      "frequency": "TID",
+      "indication": "Bipolar disorder"
+    },
+    {
+      "name": "Quetiapine",
+      "dose": "50mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Bipolar disorder"
+    },
+    {
+      "name": "Levothyroxine",
+      "dose": "75mcg",
+      "route": "PO",
+      "frequency": "daily AC",
+      "indication": "Hypothyroidism"
+    },
+    {
+      "name": "Amlodipine",
+      "dose": "5mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN"
+    },
+    {
+      "name": "Hydrochlorothiazide",
+      "dose": "25mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN"
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Hyperlipidemia"
+    },
+    {
+      "name": "Calcium carbonate",
+      "dose": "1000mg",
+      "route": "PO",
+      "frequency": "BID",
+      "indication": "Osteoporosis prevention"
+    },
+    {
+      "name": "Vitamin D3",
+      "dose": "1000IU",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "Bone health"
+    }
+  ],
+  "admission_medications": [
+    {
+      "name": "Quetiapine",
+      "dose": "50mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Bipolar disorder"
+    },
+    {
+      "name": "Levothyroxine",
+      "dose": "75mcg",
+      "route": "PO",
+      "frequency": "daily AC",
+      "indication": "Hypothyroidism"
+    },
+    {
+      "name": "Amlodipine",
+      "dose": "5mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN"
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Hyperlipidemia"
+    },
+    {
+      "name": "Ondansetron",
+      "dose": "4mg",
+      "route": "PO",
+      "frequency": "TID PRN",
+      "indication": "Nausea"
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "200mg",
+      "route": "PO",
+      "frequency": "TID",
+      "indication": "Joint pain"
+    }
+  ],
+  "discharge_medications": [
+    {
+      "name": "Lithium",
+      "dose": "150mg",
+      "route": "PO",
+      "frequency": "TID",
+      "indication": "Bipolar - restarted at lower dose"
+    },
+    {
+      "name": "Quetiapine",
+      "dose": "50mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Bipolar disorder"
+    },
+    {
+      "name": "Levothyroxine",
+      "dose": "75mcg",
+      "route": "PO",
+      "frequency": "daily AC",
+      "indication": "Hypothyroidism"
+    },
+    {
+      "name": "Amlodipine",
+      "dose": "5mg",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "HTN"
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "20mg",
+      "route": "PO",
+      "frequency": "nightly",
+      "indication": "Hyperlipidemia"
+    },
+    {
+      "name": "Ondansetron",
+      "dose": "4mg",
+      "route": "PO",
+      "frequency": "TID PRN",
+      "indication": "Nausea"
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "200mg",
+      "route": "PO",
+      "frequency": "TID",
+      "indication": "Joint pain"
+    },
+    {
+      "name": "Calcium carbonate",
+      "dose": "1000mg",
+      "route": "PO",
+      "frequency": "BID",
+      "indication": "Osteoporosis"
+    },
+    {
+      "name": "Vitamin D3",
+      "dose": "1000IU",
+      "route": "PO",
+      "frequency": "daily",
+      "indication": "Bone health"
+    }
+  ]
+}
